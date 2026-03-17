@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NovaChat</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="hero">
+      <p class="eyebrow">Simple AI Chatbot</p>
+      <h1>NovaChat</h1>
+      <p class="hero-copy">
+        A lightweight chatbot interface built with plain HTML, CSS, and JavaScript.
+      </p>
+      <div class="quick-prompts" aria-label="Suggested prompts">
+        <button class="prompt-chip" type="button">Explain photosynthesis simply</button>
+        <button class="prompt-chip" type="button">Give me three startup ideas</button>
+        <button class="prompt-chip" type="button">Write a short welcome message</button>
+      </div>
+    </section>
+
+    <section class="chat-card" aria-label="Chat interface">
+      <header class="chat-header">
+        <div>
+          <p class="status-label">Assistant Online</p>
+          <h2>Nova</h2>
+        </div>
+        <span class="status-dot" aria-hidden="true"></span>
+      </header>
+
+      <div class="chat-messages" id="chatMessages" aria-live="polite">
+        <article class="message bot">
+          <div class="avatar">AI</div>
+          <div class="bubble">
+            Hello. I am Nova. Ask a question, brainstorm an idea, or use one of the suggested prompts.
+          </div>
+        </article>
+      </div>
+
+      <form class="chat-input-area" id="chatForm">
+        <label class="sr-only" for="userInput">Type your message</label>
+        <input
+          id="userInput"
+          name="message"
+          type="text"
+          placeholder="Type your message..."
+          autocomplete="off"
+          required
+        >
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
